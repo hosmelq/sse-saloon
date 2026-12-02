@@ -40,4 +40,4 @@ try {
 }
 ```
 
-A connection that drops does not always fail the read: the loop can also end as if the server had closed the stream. The [PHP SSE documentation](https://hosmelq.com/docs/sse-php) explains how to reconnect with the last event ID.
+A connection that drops does not always fail the read: the loop can also end as if the server had closed the stream. The [PHP SSE documentation](https://hosmelq.com/docs/sse-php/v1/introduction/) explains how to reconnect with the last event ID.

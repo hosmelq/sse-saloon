@@ -16,7 +16,7 @@ Install the package with Composer:
 composer require hosmelq/sse-saloon
 ```
 
-Composer also installs [PHP SSE](https://hosmelq.com/docs/sse-php), which parses the events.
+Composer also installs [PHP SSE](https://hosmelq.com/docs/sse-php/v1/introduction/), which parses the events.
 
 ## Next steps
 

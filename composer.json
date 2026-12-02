@@ -18,9 +18,9 @@
             "email": "hosmelq@gmail.com"
         }
     ],
-    "homepage": "https://hosmelq.com/docs/sse-saloon",
+    "homepage": "https://hosmelq.com/docs/sse-saloon/v1/introduction/",
     "support": {
-        "docs": "https://hosmelq.com/docs/sse-saloon"
+        "docs": "https://hosmelq.com/docs/sse-saloon/v1/introduction/"
     },
     "require": {
         "php": "^8.4",

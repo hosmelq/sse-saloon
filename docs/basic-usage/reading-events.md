@@ -26,7 +26,7 @@ $response->asEventSource()->getRetry();
 
 When the request sends a `Last-Event-ID` header, from the connector or the request, the event source starts with that ID.
 
-The [PHP SSE documentation](https://hosmelq.com/docs/sse-php) covers events, JSON data, stopping early, and reconnecting in detail.
+The [PHP SSE documentation](https://hosmelq.com/docs/sse-php/v1/introduction/) covers events, JSON data, stopping early, and reconnecting in detail.
 
 ## Your own response class
 

@@ -4,7 +4,7 @@ description: "SSE Saloon Plugin turns Saloon requests into Server-Sent Events st
 weight: 1
 ---
 
-SSE Saloon Plugin adds Server-Sent Events (SSE) streaming to Saloon requests. Add a trait to a request, send it with your connector as usual, and iterate the events as the server sends them. [PHP SSE](https://hosmelq.com/docs/sse-php) parses the events.
+SSE Saloon Plugin adds Server-Sent Events (SSE) streaming to Saloon requests. Add a trait to a request, send it with your connector as usual, and iterate the events as the server sends them. [PHP SSE](https://hosmelq.com/docs/sse-php/v1/introduction/) parses the events.
 
 ## Quick start
 

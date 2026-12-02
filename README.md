@@ -7,7 +7,7 @@ the server sends it.
 composer require hosmelq/sse-saloon
 ```
 
-Read the [full documentation](https://hosmelq.com/docs/sse-saloon).
+Read the [full documentation](https://hosmelq.com/docs/sse-saloon/v1/introduction/).
 
 ## Development
 
